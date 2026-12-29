@@ -1,0 +1,9 @@
+-- community: web3afrika
+-- Submitted by DanonymousCoder with tools/scan.py. Check each line before opening the pull request.
+-- Change Unclassified to an ecosystem from ecosystems.txt if you know it; otherwise a maintainer will.
+repadd Solana https://github.com/DanonymousCoder/certachainnn
+repadd Monad https://github.com/DanonymousCoder/monad-hackathon
+repadd Ethereum https://github.com/DanonymousCoder/Solidity-refresh-todo
+repadd Ethereum https://github.com/DanonymousCoder/Arbitrum
+repadd Aptos https://github.com/DanonymousCoder/aptos-wallet-adapter-demo
+repadd Ethereum https://github.com/DanonymousCoder/mint_nft
